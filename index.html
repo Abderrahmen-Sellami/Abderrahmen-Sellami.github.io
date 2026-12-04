@@ -120,6 +120,7 @@ section{padding:96px 0;position:relative;z-index:1}
 
 /* Projects */
 .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.project[hidden]{display:none}
 .project{padding:28px;display:flex;flex-direction:column;position:relative;overflow:hidden;transition:transform .35s,border-color .35s}
 .project:hover{transform:translateY(-6px);border-color:rgba(14,165,233,.5)}
 .project .visual{height:150px;border-radius:var(--radius-sm);margin-bottom:22px;border:1px solid var(--line);background:linear-gradient(160deg,rgba(79,70,229,.18),rgba(14,165,233,.08));display:grid;place-items:center;overflow:hidden}
@@ -336,6 +337,13 @@ footer{position:relative;z-index:1;padding:36px 0;border-top:1px solid var(--lin
         <div class="chips"><span class="chip">Workflow</span><span class="chip">JavaScript</span><span class="chip">Automatisation</span><span class="chip">e-Gov</span></div>
         <div class="proj-links"><a href="dossier-pret/" target="_blank" rel="noopener" data-i18n="proj.demo">Voir la démo</a><a href="https://github.com/Abderrahmen-Sellami/dossier-pret" target="_blank" rel="noopener" data-i18n="proj.code">Voir sur GitHub</a></div>
       </article>
+      <article class="project glass reveal" id="projAuditSEO">
+        <div class="visual"><svg viewBox="0 0 200 110" fill="none"><rect x="18" y="16" width="96" height="62" rx="10" fill="url(#g6)" opacity=".85"/><path d="M58 34v26l22-13z" fill="#fff"/><g fill="#0ea5e9" opacity=".55"><rect x="18" y="86" width="70" height="7" rx="3.5"/><rect x="128" y="20" width="56" height="7" rx="3.5"/><rect x="128" y="34" width="40" height="7" rx="3.5"/></g><circle cx="152" cy="72" r="18" stroke="url(#g6)" stroke-width="4"/><path d="M165 85l14 14" stroke="url(#g6)" stroke-width="5" stroke-linecap="round"/><path d="M143 75l6-7 5 4 7-9" stroke="#0ea5e9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="g6" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4f46e5"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient></defs></svg></div>
+        <h3 data-i18n="proj.p6">Agent d'audit SEO YouTube</h3>
+        <p data-i18n="proj.p6d"></p>
+        <div class="chips"><span class="chip">Google Apps Script</span><span class="chip">YouTube Data API</span><span class="chip">Gemini API</span><span class="chip">SEO</span></div>
+        <div class="proj-links"><a href="https://github.com/Abderrahmen-Sellami/tp2-audit-seo-youtube" target="_blank" rel="noopener" data-i18n="proj.code">Voir sur GitHub</a></div>
+      </article>
       <!-- Projet SBF : masqué tant que l'accord n'est pas obtenu. Pour l'afficher, supprimez l'attribut « hidden ». -->
       <article class="project glass reveal" id="projSBF" hidden>
         <div class="visual"><svg viewBox="0 0 200 110" fill="none"><path d="M10 95h180" stroke="currentColor" opacity=".25"/><path d="M14 80l30-20 26 12 30-32 26 18 28-24 32 10" stroke="url(#g3)" stroke-width="3" stroke-linecap="round"/><defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#4f46e5"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient></defs></svg></div>
@@ -440,6 +448,7 @@ fr:{
  "proj.p1":"Plateforme d'enseignement et d'évaluation en ligne","proj.p1d":"Projet d'équipe à l'ESSECT (Génie logiciel et Conception orientée objet) : benchmarking, diagramme des cas d'utilisation, diagramme de classes et backlog Scrum, avec un rapport rédigé en LaTeX.",
  "proj.p2":"Activités React & Flutter","proj.p2d":"Dépôt GitHub regroupant mes activités d'Intégration Web (fondamentaux de React : JSX, composants) et de Développement mobile avec Flutter.",
  "proj.p5":"Dossier Prêt","proj.p5d":"Workflow automatisé qui pré-contrôle un dossier administratif avant le guichet : pièces manquantes, dates de validité, cohérence du nom en arabe et en latin, puis rapport, notification et rappels.","proj.demo":"Voir la démo","proj.code":"Voir sur GitHub",
+"proj.p6":"Agent d'audit SEO YouTube","proj.p6d":"Application web Google Apps Script qui audite une chaîne YouTube publique : collecte des vidéos récentes et des commentaires via la YouTube Data API, diagnostic SEO et recommandations par Gemini avec bascule automatique entre modèles, et traçage visuel de chaque étape (TP Techniques de référencement Web, ESSECT).",
  "proj.p3":"Ce portfolio","proj.p3d":"Site personnel en HTML, CSS et JavaScript natifs, sans framework : trois langues dont l'arabe en RTL, thème clair/sombre et fond animé interactif.",
  "proj.p4":"Tableau de bord de gestion énergétique de flotte","proj.p4d":"Plateforme de suivi de la consommation d'une flotte de camions, développée pendant mon stage pour accompagner une certification ISO 50001.",
  "cert.title":"Parcours","cert.sub":"Formation, expérience et langues.",
@@ -467,6 +476,7 @@ en:{
  "proj.p1":"Online teaching and assessment platform","proj.p1d":"Team project at ESSECT (Software Engineering and Object-Oriented Design): benchmarking, use case diagram, class diagram and Scrum backlog, with a report written in LaTeX.",
  "proj.p2":"React & Flutter activities","proj.p2d":"GitHub repository with my Web Integration work (React fundamentals: JSX, components) and Mobile Development activities in Flutter.",
  "proj.p5":"Dossier Prêt","proj.p5d":"Automated workflow that pre-checks an administrative file before the counter: missing documents, validity dates, name consistency across Arabic and Latin scripts, then a report, a notification and reminders.","proj.demo":"Live demo","proj.code":"View on GitHub",
+"proj.p6":"YouTube SEO audit agent","proj.p6d":"Google Apps Script web app that audits a public YouTube channel: collects recent videos and comments through the YouTube Data API, produces an SEO diagnosis and recommendations with Gemini using automatic model fallback, and shows a live trace of every step (Web SEO techniques course, ESSECT).",
  "proj.p3":"This portfolio","proj.p3d":"Personal site in plain HTML, CSS and JavaScript, no framework: three languages including right-to-left Arabic, light/dark theme and an interactive animated background.",
  "proj.p4":"Fleet energy management dashboard","proj.p4d":"Platform tracking the fuel consumption of a truck fleet, built during my internship to support an ISO 50001 certification.",
  "cert.title":"Background","cert.sub":"Education, experience and languages.",
@@ -494,6 +504,7 @@ ar:{
  "proj.p1":"منصة للتعليم والتقييم عن بُعد","proj.p1d":"مشروع جماعي بـ ESSECT (هندسة البرمجيات والتصميم الكائني): دراسة مقارنة، مخطط حالات الاستخدام، مخطط الأصناف وقائمة مهام Scrum، مع تقرير محرّر بـ LaTeX.",
  "proj.p2":"أنشطة React وFlutter","proj.p2d":"مستودع GitHub يجمع أنشطتي في مادة إدماج الويب (أساسيات React: JSX والمكوّنات) وفي تطوير الجوّال بـ Flutter.",
  "proj.p5":"ملف جاهز","proj.p5d":"مسار عمل آلي يفحص الملف الإداري قبل الشباك: الوثائق الناقصة، صلاحية التواريخ، تطابق الاسم بالعربية واللاتينية، ثم تقرير وإشعار وتذكيرات.","proj.demo":"عرض تجريبي","proj.code":"على GitHub",
+"proj.p6":"وكيل تدقيق SEO لقنوات يوتيوب","proj.p6d":"تطبيق ويب بـ Google Apps Script يدقّق قناة يوتيوب عامة: يجمع أحدث الفيديوهات والتعليقات عبر YouTube Data API، ثم يقدّم تشخيصًا وتوصيات لتحسين الظهور (SEO) بواسطة Gemini مع تبديل آلي بين النماذج، ويعرض تتبّعًا مرئيًا لكل مرحلة (مادة تقنيات تحسين الظهور على الويب، ESSECT).",
  "proj.p3":"هذا الموقع","proj.p3d":"موقع شخصي بـ HTML وCSS وJavaScript دون أي إطار عمل: ثلاث لغات منها العربية من اليمين إلى اليسار، وضع فاتح/داكن وخلفية متحركة تفاعلية.",
  "proj.p4":"لوحة قيادة لإدارة طاقة الأسطول","proj.p4d":"منصة لمتابعة استهلاك أسطول شاحنات، طوّرتها خلال تربصي لمرافقة الحصول على شهادة ISO 50001.",
  "cert.title":"المسار","cert.sub":"التكوين، الخبرة واللغات.",
@@ -618,7 +629,7 @@ document.getElementById("cvBtn").addEventListener("click",()=>{
   c.push("  "+CONFIG.linkedin,"  "+CONFIG.github,"  "+t("contact.locv"));
   const exp=[`  • ${t("cert.c2")} — ${t("cert.c2d")}`];
   if(visible("certSBF"))exp.push(`  • ${t("cert.c5")} — ${t("cert.c5d")}`);
-  const proj=["p1","p2","p3"];if(visible("projSBF"))proj.unshift("p4");
+  const proj=["p1","p2","p6","p3"];if(visible("projSBF"))proj.unshift("p4");
   const txt=["ABDERRAHMEN SELLAMI",t("cv.title"),L,
    t("cv.contact"),...c,"",
    t("cv.edu"),`  • ${t("cert.c1")} — ${t("cert.c1d")}`,`  • ${t("cert.c3")} — ${t("cert.c3d")}`,"",
